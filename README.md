@@ -10,10 +10,10 @@ portfolio website
     <h1 align="center">Personal Details</h1>
     <hr>
 
-    <h3>My Instruction!!</h3>
+    <h3>My Deatils!!</h3>
 
-    <p><b>Name:</b> Shreya Sanjay Sutar</p>
-    <p><b>Age:</b> 18</p>
+    <p><b>Name:</b> Shreya Sanjay Sutar.</p>
+    <p><b>Age:</b> 18 </p>
     <p><b>Gender:</b> Female</p>
     <p><b>College:</b> D.Y.Patil University , Talsande</p>
     <p><b>Course:</b> BSc.data science </p>
